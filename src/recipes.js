@@ -10,10 +10,10 @@ export const recipes = [
     "steps": ["鲜虾剪去长须并冲洗，姜切片、葱切段。","锅中加水、姜、葱和料酒，大火煮沸。","放虾煮约90秒，全部卷曲变红后立即捞出，过凉开水。","蒜末、生抽和香醋调成蘸汁，虾剥壳后蘸食。"],
     "doneness": "虾肉最厚处中心达到63°C，完全不透明、肉质紧实；虾壳颜色和卷曲仅作辅助，红虾生时也可能已呈红色。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "用酸香蘸汁代替厚油酱，咸味少量即可。",
-    "image": "assets/dishes/blanched-shrimp.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E7%99%BD%E7%81%BC%E8%99%BE/%E7%99%BD%E7%81%BC%E8%99%BE.webp",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "bream-tofu-stew",
@@ -25,10 +25,10 @@ export const recipes = [
     "steps": ["请摊主处理鱼鳞、鳃和内脏，回家冲净擦干；豆腐切块。","不粘锅放油和姜，将鱼两面各煎约1分钟至定型。","倒入开水和葱段，水开后加豆腐，小火炖12–15分钟。","检查鱼肉最厚处熟透，再加盐和白胡椒调匀。"],
     "doneness": "鱼肉最厚处中心达到63°C、完全不透明并可轻松分离，探头避开鱼骨。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "盐最后放，不加鸡精或额外酱油；这是单人份，别再另加一大块豆腐。",
-    "image": "assets/dishes/bream-tofu-stew.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E9%B3%8A%E9%B1%BC%E7%82%96%E8%B1%86%E8%85%90/%E9%B3%8A%E9%B1%BC%E7%82%96%E8%B1%86%E8%85%90.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "razor-clam-egg",
@@ -70,10 +70,10 @@ export const recipes = [
     "steps": ["鱼处理干净擦干，两面各划一刀，鱼身和腹内放姜片并淋料酒。","蒸锅水沸后放鱼，大火蒸8分钟，关火焖2分钟。","倒掉盘中腥水，去掉旧姜片，铺新鲜葱丝。","蒸鱼豉油淋在盘边，8ml油烧至微冒烟后浇葱丝。"],
     "doneness": "鱼肉最厚处中心达到63°C、完全不透明并可轻松分离；探头避开鱼骨，鱼眼变白、外皮颜色不能代替中心熟透判断。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "只靠葱姜和豉油提味，热油用量控制在一茶匙多。",
-    "image": "assets/dishes/scallion-mandarin-fish.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E8%91%B1%E6%B2%B9%E6%A1%82%E9%B1%BC/%E8%91%B1%E6%B2%B9%E6%A1%82%E9%B1%BC.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "pan-red-shrimp",
@@ -85,10 +85,10 @@ export const recipes = [
     "steps": ["红虾解冻后用厨房纸吸干，沿背部挑去虾线。","盐、黑胡椒和蒜姜末抓匀，静置5分钟。","平底锅放油，中火将虾两面各煎2分钟，虾背卷起后转小火。","关火挤少量柠檬汁，利用余温翻匀。"],
     "doneness": "虾肉最厚处中心达到63°C，完全不透明、肉质紧实；虾壳颜色和卷曲仅作辅助，红虾生时也可能已呈红色。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "盐、黑胡椒和柠檬即可，不需要再放辣酱或黄油。",
-    "image": "assets/dishes/pan-red-shrimp.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E5%B9%B2%E7%85%8E%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%BA%A2%E8%99%BE/%E5%B9%B2%E7%85%8E%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%BA%A2%E8%99%BE.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "butter-shrimp",
@@ -100,10 +100,10 @@ export const recipes = [
     "steps": ["虾去虾线并吸干，蒜切末。","锅小火融化黄油，放蒜末炒香但不变色。","放虾中火每面煎90秒，沿锅边加20ml水形成薄汁。","撒盐、黑胡椒，关火后挤柠檬汁。"],
     "doneness": "虾肉最厚处中心达到63°C，完全不透明、肉质紧实；虾壳颜色和卷曲仅作辅助，红虾生时也可能已呈红色。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "黄油只用5g，蒜和柠檬补足香气；不用额外酱汁。",
-    "image": "assets/dishes/butter-shrimp.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E9%BB%84%E6%B2%B9%E7%85%8E%E8%99%BE/%E9%BB%84%E6%B2%B9%E7%85%8E%E8%99%BE.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "mixed-grilled-fish",
@@ -130,10 +130,10 @@ export const recipes = [
     "steps": ["罗氏虾剪须并挑虾线，蒜切末，黄芥末与生抽、水调匀。","锅中小火化开黄油，炒香蒜末。","放虾中火煎1分钟，倒入芥末汁，盖盖焖4分钟。","开盖收至薄汁，撒黑胡椒。"],
     "doneness": "虾肉最厚处中心达到63°C，完全不透明、肉质紧实；虾壳颜色和卷曲仅作辅助，红虾生时也可能已呈红色。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "芥末负责香气，黄油仅用于挂味；避免再加糖和浓酱。",
-    "image": "assets/dishes/mustard-butter-prawns.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E8%8A%A5%E6%9C%AB%E9%BB%84%E6%B2%B9%E7%BD%97%E6%B0%8F%E8%99%BE/%E8%8A%A5%E6%9C%AB%E9%BB%84%E6%B2%B9%E7%BD%97%E6%B0%8F%E8%99%BE.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "carp-cabbage-stew",
@@ -145,10 +145,10 @@ export const recipes = [
     "steps": ["鲤鱼段刮净腹内黑膜，冲洗后擦干；白菜切大块。","不粘锅少油煎鱼皮面2分钟，放入姜片和葱。","倒入开水，盖盖中火煮12分钟，再放白菜炖8分钟。","用盐和少量香醋调味，避免频繁翻动鱼块。"],
     "doneness": "鱼肉最厚处中心达到63°C、完全不透明并可轻松分离；探头避开鱼骨，鱼眼变白、外皮颜色不能代替中心熟透判断。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "醋能压住河鱼腥味，盐和葱花适量即可。",
-    "image": "assets/dishes/carp-cabbage-stew.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E9%B2%A4%E9%B1%BC%E7%82%96%E7%99%BD%E8%8F%9C/%E9%B2%A4%E9%B1%BC%E7%82%96%E7%99%BD%E8%8F%9C.jpeg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "steamed-sea-bass",
@@ -160,10 +160,10 @@ export const recipes = [
     "steps": ["鲈鱼洗净擦干，腹部放姜片，表面淋料酒。","盘底垫两根葱段，将鱼架起，水沸后大火蒸8分钟。","焖2分钟取出，倒掉腥水并去掉葱姜。","铺新葱丝，淋豉油，再浇烧热的5ml油。"],
     "doneness": "鱼肉最厚处中心达到63°C、完全不透明并可轻松分离；探头避开鱼骨，鱼眼变白、外皮颜色不能代替中心熟透判断。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "豉油已有咸味，不再加盐；油只用于激香葱丝。",
-    "image": "assets/dishes/steamed-sea-bass.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E6%B8%85%E8%92%B8%E9%B2%88%E9%B1%BC/%E6%B8%85%E8%92%B8%E9%B2%88%E9%B1%BC.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "garlic-shrimp",
@@ -175,10 +175,10 @@ export const recipes = [
     "steps": ["虾开背去虾线，保留虾壳，平铺在浅盘中。","蒜切末，一半用5ml油小火炒香，与另一半生蒜、生抽和水混合。","蒜蓉铺在虾背，水沸后大火蒸5分钟。","出锅撒葱花，盘内汁水淋回虾身。"],
     "doneness": "虾肉最厚处中心达到63°C，完全不透明、肉质紧实；虾壳颜色和卷曲仅作辅助，红虾生时也可能已呈红色。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "熟蒜与生蒜各半，香气足且少油；生抽量控制。",
-    "image": "assets/dishes/garlic-shrimp.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E8%92%9C%E8%93%89%E8%99%BE/2.jpeg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "tomato-shrimp",
@@ -220,10 +220,10 @@ export const recipes = [
     "steps": ["请摊主去鳞、鳃和内脏，鱼洗净擦干，两面薄薄拍上2g淀粉。","不粘锅放油和姜片，放鱼中小火煎约4分钟至定型。","翻面煎约4分钟，加入蒜、生抽和水，加盖焖3–5分钟。","检查最厚鱼肉熟透后出锅，不另加油或盐。"],
     "doneness": "鱼肉最厚处中心达到63°C、完全不透明并可轻松分离，探头避开鱼骨。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "淀粉整份只有2g，用不粘锅降低粘锅风险；生抽仅5ml。",
-    "image": "assets/dishes/pan-crispy-fish.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E9%A6%99%E7%85%8E%E7%BF%98%E5%98%B4%E9%B1%BC/%E9%A6%99%E7%85%8E%E7%BF%98%E5%98%B4%E9%B1%BC.jpeg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "tomato-fish",
@@ -250,10 +250,10 @@ export const recipes = [
     "steps": ["鱼片擦干，番茄和青椒切块，姜切片。","不粘锅放油和姜，将鱼片两面煎至定型。","倒入啤酒、水和番茄，小火煮8–10分钟，中途放入青椒。","鱼最厚处熟透后加生抽，开盖略收汁即可。"],
     "doneness": "鱼肉最厚处中心达到63°C、完全不透明并可轻松分离，探头避开鱼骨。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "不额外加盐；啤酒减为80ml，烹调不能保证酒精全部挥发，需避酒时以等量水代替。",
-    "image": "assets/dishes/yangshuo-beer-fish.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E9%98%B3%E6%9C%94%E5%95%A4%E9%85%92%E9%B1%BC/%E9%98%B3%E6%9C%94%E5%95%A4%E9%85%92%E9%B1%BC.png",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "braised-prawns",
@@ -265,10 +265,10 @@ export const recipes = [
     "steps": ["虾剪须、开背去线，擦干；姜葱切段。","锅放油，下姜葱和大虾，中火煎至两面变红。","加番茄酱、生抽、料酒和水，盖盖焖4分钟。","开盖收成薄汁，不断翻动使虾裹汁。"],
     "doneness": "虾肉最厚处中心达到63°C，完全不透明、肉质紧实；虾壳颜色和卷曲仅作辅助，红虾生时也可能已呈红色。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "番茄酱只用来上色，不放糖和额外油，咸度来自少量生抽。",
-    "image": "assets/dishes/braised-prawns.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E6%B2%B9%E7%84%96%E5%A4%A7%E8%99%BE/%E6%B2%B9%E7%84%96%E5%A4%A7%E8%99%BE.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "pakistani-beef-curry",
@@ -280,10 +280,10 @@ export const recipes = [
     "steps": ["牛肉逆纹切薄片，番茄切块，洋葱切丁。","锅中放油炒软洋葱和番茄，再放咖喱粉翻匀。","放牛肉和水，煮开后小火炖35–45分钟，必要时补少量开水防干锅。","牛肉熟透且软烂后加盐；仍偏韧就继续炖，不用固定时间硬出锅。"],
     "doneness": "牛肉全熟且易嚼，薄片中心达到75°C，普通牛肉的软烂时间会随部位变化。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "选无盐咖喱粉而不是咖喱块，不加椰浆或糖；加盐总共1g。",
-    "image": "assets/dishes/pakistani-beef-curry.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E7%89%9B%E8%82%89%E5%92%96%E5%96%B1/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E7%89%9B%E8%82%89%E5%92%96%E5%96%B1.png",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "winter-melon-stuffed-pork",
@@ -325,10 +325,10 @@ export const recipes = [
     "steps": ["鸡腿切约1.5cm丁，青红椒洗净切块，姜蒜切末。","不粘锅加油和姜蒜，放鸡丁煎至两面变色。","加水盖锅，小火焖约5–7分钟，检查鸡丁中心熟透。","加入青红椒和生抽，再翻炒2–3分钟至椒块熟软。"],
     "doneness": "鸡鸭肉最厚处中心达到75°C，探头避开骨头；无生肉、无血水。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "不追求干煸焦脆口感，3ml油一轮煎炒完成；不加盐。",
-    "image": "assets/dishes/dry-fried-chicken.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E5%B9%B2%E7%85%B8%E4%BB%94%E9%B8%A1/%E5%B9%B2%E7%85%B8%E4%BB%94%E9%B8%A1%E6%88%90%E5%93%81.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "kung-pao-chicken",
@@ -340,10 +340,10 @@ export const recipes = [
     "steps": ["鸡胸切1.5cm丁，加生抽、淀粉和10ml水抓匀10分钟。","黄瓜、胡萝卜切丁，生抽、香醋和30ml水调成碗汁。","锅放油，鸡丁中火炒至变白散开，再放干辣椒和葱。","加胡萝卜炒2分钟，放黄瓜，倒碗汁翻至挂身，关火拌入花生。"],
     "doneness": "鸡／鸭肉最厚处中心达到75°C，探头避开骨头；整块切开无半透明生肉，表面上色和骨边汁水仅作辅助判断。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "用醋和水淀粉形成薄汁，花生只12g；不放糖也能有明显的酸甜层次。",
-    "image": "assets/dishes/kung-pao-chicken.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81/%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "radish-beef-brisket",
@@ -355,10 +355,10 @@ export const recipes = [
     "steps": ["牛腩冷水下锅煮开3分钟，捞出洗去浮沫并切3cm块。","牛腩、姜、八角、桂皮、料酒和800ml热水入锅，小火炖55分钟。","白萝卜切滚刀块，放入锅中续炖20分钟。","拣出香料，加生抽和盐，再收汁5分钟。"],
     "doneness": "肉块最厚处中心达到75°C并继续炖至所需软度；安全熟透与炖软是两回事，筷子能插入不替代中心温度判断。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "广式家常味以生抽和香料为主，撇去浮油，萝卜吸味后盐要少。",
-    "image": "assets/dishes/radish-beef-brisket.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E5%B9%BF%E5%BC%8F%E8%90%9D%E5%8D%9C%E7%89%9B%E8%85%A9/%E5%B9%BF%E5%BC%8F%E8%90%9D%E5%8D%9C%E7%89%9B%E8%85%A9.webp",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "black-pepper-beef",
@@ -370,10 +370,10 @@ export const recipes = [
     "steps": ["牛里脊逆纹切1cm条，加生抽、淀粉和10ml水抓匀。","洋葱切丝，彩椒切条，黑胡椒现磨。","锅烧热放油，牛柳快速铺开，煎至一面变色后翻面。","加洋葱和彩椒大火炒1分钟，撒黑胡椒并沿锅边加10ml水，牛肉刚熟即关火。"],
     "doneness": "肉片／肉块最厚处中心达到75°C，切面无半透明生肉；表面焦香、变色或固定翻面次数不能代替中心熟透。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "黑胡椒和洋葱是主味，不放黑椒酱和糖，牛肉薄切可缩短加热。",
-    "image": "assets/dishes/black-pepper-beef.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E9%BB%91%E6%A4%92%E7%89%9B%E6%9F%B3/%E9%BB%91%E6%A4%92%E7%89%9B%E6%9F%B3.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "ginger-chicken",
@@ -385,10 +385,10 @@ export const recipes = [
     "steps": ["鸡腿切约2cm块，青椒切块，嫩姜和葱切段。","锅中加油煸香姜片，放鸡块翻至表面变色。","倒入水和生抽，加盖小火焖8–10分钟，防止烧干。","确认鸡肉中心熟透后加青椒和葱，煮约3分钟至青椒熟软。"],
     "doneness": "鸡鸭肉最厚处中心达到75°C，探头避开骨头；无生肉、无血水。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "用姜葱提味，不加老抽或糖，不再额外补盐和油。",
-    "image": "assets/dishes/ginger-chicken.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E5%A7%9C%E7%82%92%E9%B8%A1/%E5%A7%9C%E7%82%92%E9%B8%A1.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "braised-beef",
@@ -400,10 +400,10 @@ export const recipes = [
     "steps": ["牛腱冷水浸泡20分钟，冷水下锅煮开3分钟，洗净浮沫。","锅中放牛腱、姜葱、香料、生抽、老抽、料酒和热水。","小火卤55分钟，保持水面微沸，关火再浸15分钟。","捞出稍凉后逆纹切薄片，淋两勺滤清的卤汁。"],
     "doneness": "肉块最厚处中心达到75°C并继续炖至所需软度；安全熟透与炖软是两回事，筷子能插入不替代中心温度判断。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "卤汁减盐，老抽只上色；切片后按需蘸少量醋蒜汁。",
-    "image": "assets/dishes/braised-beef.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E9%85%B1%E7%89%9B%E8%82%89/%E9%85%B1%E7%89%9B%E8%82%89.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "sauce-pork-ribs",
@@ -415,10 +415,10 @@ export const recipes = [
     "steps": ["小排修去可见肥肉，冷水下锅煮开焯3分钟，捞出冲净。","排骨、姜葱和水入锅，煮开后小火炖35–40分钟。","萝卜切块，连同生抽加入，再炖12–15分钟至软熟。","检查排骨熟透、肉易离骨，撇去浮油，只淋少量清汁。"],
     "doneness": "排骨最厚肉处达到75°C，探头避开骨头，肉熟透且易从骨头分离。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "不加糖和额外油，不收成厚酱；带骨排骨150g已是整份用量。",
-    "image": "assets/dishes/sauce-pork-ribs.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E9%85%B1%E6%8E%92%E9%AA%A8/2.jpeg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "jiao-bai-pork",
@@ -430,10 +430,10 @@ export const recipes = [
     "steps": ["里脊切薄片，加生抽和淀粉抓匀；茭白切片、红椒切丝。","锅烧热放一半油，肉片快速滑散至变白后盛出。","放余油和蒜末，加入茭白大火炒2分钟，加30ml水。","倒回肉片和红椒，再炒1分钟，汁水收干即出锅。"],
     "doneness": "猪肉最厚处中心达到75°C，切开无半透明生肉；排骨测肉厚处避开骨头，炖至易离骨只作辅助判断。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "生抽提供咸鲜，茭白本味清甜；不额外加盐和糖，油5ml分两次用。",
-    "image": "assets/dishes/jiao-bai-pork.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E8%8C%AD%E7%99%BD%E7%82%92%E8%82%89/2.jpeg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "air-fry-chicken",
@@ -445,10 +445,10 @@ export const recipes = [
     "steps": ["鸡腿肉切成厚度接近的块，拌生抽、蒜末和黑胡椒，冷藏腌5分钟。","薄拍2g淀粉，单层放入预热180°C的空气炸锅。","烤约8分钟后翻面，再烤8–10分钟，检查最厚处熟度。","无空气炸锅可用200°C烤箱烤18–22分钟，中心熟透才出炉。"],
     "doneness": "鸡鸭肉最厚处中心达到75°C，探头避开骨头；无生肉、无血水。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "不加糖、不刷油，去皮鸡腿不宣传脆皮；生抽6ml即可。",
-    "image": "assets/dishes/air-fry-chicken.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E8%84%86%E7%9A%AE%E7%8E%B0%E8%85%8C%E7%82%B8%E9%B8%A1/%E5%A4%96%E7%84%A6%E9%87%8C%E5%AB%A9%E7%9A%84%E8%84%86%E7%9A%AE%E7%A9%BA%E6%B0%94%E7%82%B8%E9%94%85%E7%82%B8%E9%B8%A1.jpeg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "mouthwatering-chicken",
@@ -460,10 +460,10 @@ export const recipes = [
     "steps": ["鸡肉放入加姜葱的沸水中，转小火煮约12–15分钟。","检查鸡肉中心熟透后，用干净夹子取出，稍放至不烫手。","黄瓜洗净切丝垫盘，鸡肉用干净刀板切片放上。","生抽、香醋和蒜末调匀淋入，温热食用，不做长时间室温冷却。"],
     "doneness": "鸡鸭肉最厚处中心达到75°C，探头避开骨头；无生肉、无血水。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "省略辣椒油与糖，酸蒜汁提味；熟鸡肉不要接触生肉刀板。",
-    "image": "assets/dishes/mouthwatering-chicken.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E5%8F%A3%E6%B0%B4%E9%B8%A1/%E5%8F%A3%E6%B0%B4%E9%B8%A1.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "chilled-shredded-chicken",
@@ -475,10 +475,10 @@ export const recipes = [
     "steps": ["鸡胸横向切薄，冷水入锅加姜片，水开后煮9分钟并焖3分钟。","用叉子将鸡胸顺纹撕细丝，黄瓜和胡萝卜切细丝。","生抽、香醋、蒜末、芝麻和香油调匀。","菜丝垫底，鸡丝淋汁，食用前拌匀。"],
     "doneness": "鸡／鸭肉最厚处中心达到75°C，探头避开骨头；整块切开无半透明生肉，表面上色和骨边汁水仅作辅助判断。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "酸香汁以醋为主，香油只2ml；鸡丝与蔬菜比例约1:1。",
-    "image": "assets/dishes/chilled-shredded-chicken.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E5%87%89%E6%8B%8C%E9%B8%A1%E4%B8%9D/%E5%87%89%E6%8B%8C%E9%B8%A1%E4%B8%9D.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "five-spice-beef",
@@ -490,10 +490,10 @@ export const recipes = [
     "steps": ["牛腱冷水浸15分钟，再冷水下锅汆3分钟，洗净。","牛腱和所有香料放入锅，加热水和生抽、料酒。","水开后转小火卤50分钟，关火浸15分钟。","逆纹切薄片，浇少量过滤后的卤汁。"],
     "doneness": "肉块最厚处中心达到75°C并继续炖至所需软度；安全熟透与炖软是两回事，筷子能插入不替代中心温度判断。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "卤味咸度来自生抽，切片后可按需要蘸醋；不再配高盐蘸酱。",
-    "image": "assets/dishes/five-spice-beef.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E5%8D%A4%E8%8F%9C/%E5%8D%A4%E7%89%9B%E8%82%89.jpeg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "mapo-tofu",
@@ -505,10 +505,10 @@ export const recipes = [
     "steps": ["豆腐切块，沸水焯1分钟沥干；淀粉用20ml配方水调匀。","不粘锅放油、蒜末和豆瓣酱，小火炒香后加牛肉末炒散。","加余下水、生抽和豆腐，煮开后小火煮4–5分钟至肉末熟透。","淋薄芡轻推，煮约1分钟后撒花椒粉，不再加盐或泼油。"],
     "doneness": "肉末与豆腐混合菜中心达到75°C，肉末无生肉色，豆腐热透。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "豆瓣酱已有盐，生抽仅2ml；薄汁即可，不把所有酱汁拌饭。",
-    "image": "assets/dishes/mapo-tofu.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90/1.jpeg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "steak",
@@ -520,10 +520,10 @@ export const recipes = [
     "steps": ["牛排提前15分钟回温，用厨房纸充分吸干，两面撒盐和黑胡椒。","厚底锅烧热放油，牛排下锅后不要立刻移动，煎90秒。","翻面再煎90秒，放蒜和迷迭香，侧立煎脂肪边30秒。","取出静置4分钟，逆纹切片。"],
     "doneness": "仅完整、未注射未机械嫩化牛排：中心至少63°C并离火静置3分钟；重组、注射或来源不明牛排须按包装要求彻底加热，不以煎面时间判断。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "盐和现磨黑胡椒足够，不用黄油和浓汁；静置后再切可锁住肉汁。",
-    "image": "assets/dishes/steak.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E7%89%9B%E6%8E%92/%E7%89%9B%E6%8E%92.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "beer-duck",
@@ -535,10 +535,10 @@ export const recipes = [
     "steps": ["鸭块修去可见肥油，冷水下锅焯3分钟，捞出沥干。","不粘锅不放油，小火煸鸭块至出油，倒掉析出的油脂。","放姜蒜、啤酒、水和生抽，小火炖30分钟，缺水时补开水。","加萝卜块再炖15–20分钟至鸭肉熟透易嚼，出锅前撇浮油。"],
     "doneness": "鸡鸭肉最厚处中心达到75°C，探头避开骨头；无生肉、无血水。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "不加老抽、糖、油和盐；少喝汤。需避酒时把100ml啤酒换成水，不能保证酒精全部挥发。",
-    "image": "assets/dishes/beer-duck.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E5%95%A4%E9%85%92%E9%B8%AD/%E5%95%A4%E9%85%92%E9%B8%AD.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "stuffed-green-pepper",
@@ -565,10 +565,10 @@ export const recipes = [
     "steps": ["里脊切薄片，土豆去皮切约3mm片，青椒切块。","锅中加油和姜，将土豆略炒后加水，盖锅焖约5分钟至熟。","推开土豆，放肉片炒散，必要时补少量水防粘。","加青椒和生抽，翻炒至肉片全熟、青椒熟软后出锅。"],
     "doneness": "肉末或肉片与蔬菜混合菜中心达到75°C，无生肉和流动蛋液。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "土豆按生重100g，已计入本餐主食；米饭只用熟重约100g的小碗，不再加面。",
-    "image": "assets/dishes/pepper-potato-pork.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E9%9D%92%E6%A4%92%E5%9C%9F%E8%B1%86%E7%82%92%E8%82%89/%E9%9D%92%E6%A4%92%E5%9C%9F%E8%B1%86%E7%82%92%E8%82%89.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "steamed-mandarin-fish",
@@ -580,10 +580,10 @@ export const recipes = [
     "steps": ["鳜鱼去鳃、鳞和内脏，擦干后在鱼身划两刀，腹内放姜片。","鱼身淋料酒，盘底架葱段，水沸后大火蒸8分钟。","关火焖2分钟，倒掉盘内腥水并去掉旧姜葱。","铺新葱丝，淋豉油，再浇烧热的3ml油。"],
     "doneness": "鱼肉最厚处中心达到63°C、完全不透明并可轻松分离；探头避开鱼骨，鱼眼变白、外皮颜色不能代替中心熟透判断。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "鳜鱼肉质清甜，葱姜与少量豉油即可，热油不超过半汤匙。",
-    "image": "assets/dishes/steamed-mandarin-fish.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E6%B8%85%E8%92%B8%E9%B3%9C%E9%B1%BC/%E6%B8%85%E8%92%B8%E9%B3%9C%E9%B1%BC%E6%88%90%E5%93%81%E5%9B%BE.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "lean-pork-potato",
@@ -595,10 +595,10 @@ export const recipes = [
     "steps": ["里脊逆纹切薄片，土豆去皮切约3mm薄片，葱姜切好。","不粘锅加油和姜，放土豆翻匀，加水盖锅焖约5分钟。","土豆熟后放入肉片并炒散，继续煮炒至肉片中心全熟。","加入生抽和葱花，轻轻翻匀即可，不用额外油炒脆土豆。"],
     "doneness": "肉末或肉片与蔬菜混合菜中心达到75°C，无生肉和流动蛋液。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "土豆100g生重，固定米饭不超过约100g熟重；不加糖或额外盐。",
-    "image": "assets/dishes/lean-pork-potato.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E7%98%A6%E8%82%89%E5%9C%9F%E8%B1%86%E7%89%87/%E7%98%A6%E8%82%89%E5%9C%9F%E8%B1%86%E7%89%87.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "boiled-beef",
@@ -610,10 +610,10 @@ export const recipes = [
     "steps": ["牛肉逆纹切薄片，加淀粉和一半生抽抓匀，白菜切段、豆芽洗净。","锅中加油小火煸香花椒和干辣椒，再加水煮开。","先放白菜和豆芽煮5–6分钟至熟透，加入余下生抽。","把牛肉片逐片滑入微沸汤中煮至全熟，不再另烧一层热油泼上。"],
     "doneness": "牛肉薄片中心达到75°C，豆芽与白菜全熟；不要只凭肉片表面变色判断。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "整份仅3ml油和6ml生抽；不加豆瓣酱，不把整锅汤喝完。",
-    "image": "assets/dishes/boiled-beef.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E6%B0%B4%E7%85%AE%E7%89%9B%E8%82%89/sznr12.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "winter-melon-rib-soup",
@@ -640,10 +640,10 @@ export const recipes = [
     "steps": ["牛肉切约2cm小块，冷水焯净；番茄、土豆、洋葱洗净切块。","锅中放牛肉、姜、洋葱、一半番茄和水，煮开后小火炖45–60分钟。","牛肉接近软烂时加土豆和剩余番茄，再炖15分钟，防止烧干。","确认牛肉全熟软烂、土豆熟透后加生抽，留半碗薄汤即可。"],
     "doneness": "牛肉中心达到75°C且容易咬断，土豆无硬芯；肉仍韧时延长炖煮。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "不加油和糖，生抽6ml先尝味、不再额外补盐；米饭只用小碗。",
-    "image": "assets/dishes/tomato-potato-beef.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E8%A5%BF%E7%BA%A2%E6%9F%BF%E5%9C%9F%E8%B1%86%E7%82%96%E7%89%9B%E8%82%89/abaaba_1.png",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "pumpkin-steamed-chicken",
@@ -670,10 +670,10 @@ export const recipes = [
     "steps": ["黄牛肉逆纹切薄片，加生抽、淀粉和10ml水抓匀。","螺丝椒斜切、姜蒜切片，小米辣按口味切圈。","锅烧至很热，放油和牛肉快速滑散，刚变白立刻盛出。","原锅炒姜蒜、辣椒1分钟，倒回牛肉并加10ml水，快速翻匀。"],
     "doneness": "肉片／肉块最厚处中心达到75°C，切面无半透明生肉；表面焦香、变色或固定翻面次数不能代替中心熟透。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "小米辣和螺丝椒做主味，不放重油和糖；牛肉先出锅防止变老。",
-    "image": "assets/dishes/yellow-beef-stirfry.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E5%B0%8F%E7%82%92%E9%BB%84%E7%89%9B%E8%82%89/%E5%B0%8F%E7%82%92%E9%BB%84%E7%89%9B%E8%82%89.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "chicken-liver-stirfry",
@@ -685,10 +685,10 @@ export const recipes = [
     "steps": ["鸡肝去筋膜切薄片，用专用生肉刀板处理；青椒切块。","不粘锅放油煸香姜蒜，放鸡肝炒散，再加30ml水。","盖锅小火煮约3–5分钟，检查最厚鸡肝中心温度。","加入青椒和生抽，继续翻炒至青椒熟软、鸡肝彻底熟透。"],
     "doneness": "鸡肝最厚处中心达到75°C，不能只凭切面颜色判断；生熟刀板分开。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "鸡肝维生素A和胆固醇较高，每1–2周至多安排一次；先在全部菜谱里选，别频繁重复吃。",
-    "image": "assets/dishes/chicken-liver-stirfry.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E5%B0%8F%E7%82%92%E9%B8%A1%E8%82%9D/%E6%88%90%E5%93%81.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "xinjiang-chicken",
@@ -700,10 +700,10 @@ export const recipes = [
     "steps": ["鸡腿、土豆、青红椒、番茄和洋葱分别切块，鸡肉不要切得过大。","锅中放油煸香姜和洋葱，加入鸡块翻至表面变色。","加番茄、土豆、生抽和水，小火炖20–25分钟，缺水时补开水。","鸡肉和土豆熟透后放青红椒，再煮3分钟至熟软。"],
     "doneness": "鸡鸭肉最厚处中心达到75°C，探头避开骨头；无生肉、无血水。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "不加糖或额外盐，不配面条；这道分量较足，米饭保持小碗即可。",
-    "image": "assets/dishes/xinjiang-chicken.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E6%96%B0%E7%96%86%E5%A4%A7%E7%9B%98%E9%B8%A1/%E5%A4%A7%E7%9B%98%E9%B8%A1.jpeg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "chu-hou-beef-brisket",
@@ -715,10 +715,10 @@ export const recipes = [
     "steps": ["牛腩修去明显肥油，切约2cm块，冷水焯净；萝卜切块。","牛腩、姜、柱候酱、生抽和水放入压力锅，水量须满足锅具最低要求。","按锅具说明上压后炖约25分钟，按说明安全泄压后才能开盖。","加入萝卜开盖煮12–15分钟至熟软，牛腩仍韧则继续炖，最后撇油。"],
     "doneness": "牛腩中心达到75°C且软烂易嚼，压力锅严格按说明泄压后开盖。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "柱候酱5g、生抽3ml已带盐，不加糖和盐；只淋少量清汁。",
-    "image": "assets/dishes/chu-hou-beef-brisket.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E6%9F%B1%E5%80%99%E7%89%9B%E8%85%A9/%E6%9F%B1%E5%80%99%E7%89%9B%E8%85%A9.jpeg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "zibo-bbq",
@@ -730,10 +730,10 @@ export const recipes = [
     "steps": ["羊肉逆纹切薄片，加生抽和一半孜然腌10分钟。","羊肉与葱段间隔穿成签，表面刷3ml油。","平底锅或烤盘高温煎烤，每面1.5分钟。","撒盐、剩余孜然和辣椒粉，搭配洗净生菜包食。"],
     "doneness": "肉片／肉块最厚处中心达到75°C，切面无半透明生肉；表面焦香、变色或固定翻面次数不能代替中心熟透。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "生菜包肉减少主食和酱料，孜然、辣椒粉提味；不蘸高盐烧烤酱。",
-    "image": "assets/dishes/zibo-bbq.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E6%B7%84%E5%8D%9A%E7%83%A7%E7%83%A4/%E6%B7%84%E5%8D%9A%E7%83%A7%E7%83%A4.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "spinach-eggs",
@@ -745,10 +745,10 @@ export const recipes = [
     "steps": ["菠菜洗净，沸水焯20秒后捞出挤干，切段。","鸡蛋加少量盐打散，锅放一半油炒至刚凝固，盛出。","放余油和蒜末，加入菠菜大火炒30秒。","倒回鸡蛋，加20ml水与剩余盐，翻匀即可。"],
     "doneness": "鸡蛋完全凝固、无流动蛋液，蛋类菜中心达到71°C；配菜也须热透，不以炒散或表面凝固代替中心熟透。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "先焯菠菜去涩，鸡蛋少油炒嫩；盐总量1.5g。",
-    "image": "assets/dishes/spinach-eggs.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%8F%A0%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "cabbage-eggs-noodles",
@@ -760,10 +760,10 @@ export const recipes = [
     "steps": ["粉丝用温水泡软剪短，包菜洗净切丝，鸡蛋打散。","不粘锅放油，倒入蛋液炒至完全凝固，盛出备用。","原锅放包菜和水焖约3分钟，再加粉丝和生抽煮至熟软。","倒回鸡蛋翻匀，确认蛋液全凝固后关火，不再补油。"],
     "doneness": "鸡蛋完全凝固、混合菜中心达到75°C，包菜和粉丝均熟透。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "粉丝仅15g干重，米饭保持熟重约100g；不另加糖、盐或蚝油。",
-    "image": "assets/dishes/cabbage-eggs-noodles.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E5%8C%85%E8%8F%9C%E7%82%92%E9%B8%A1%E8%9B%8B%E7%B2%89%E4%B8%9D/1.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "zucchini-eggs",
@@ -775,10 +775,10 @@ export const recipes = [
     "steps": ["西葫芦切半圆薄片，鸡蛋加少量盐打散。","锅放一半油，鸡蛋液凝固后马上盛出。","放入余油与蒜末，西葫芦大火翻炒2分钟。","加15ml水和剩余盐，倒回鸡蛋，炒至西葫芦刚软。"],
     "doneness": "鸡蛋完全凝固、无流动蛋液，蛋类菜中心达到71°C；配菜也须热透，不以炒散或表面凝固代替中心熟透。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "西葫芦出水多，盐后放；不勾芡、不再加酱。",
-    "image": "assets/dishes/zucchini-eggs.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E8%A5%BF%E8%91%AB%E8%8A%A6%E7%82%92%E9%B8%A1%E8%9B%8B/%E8%A5%BF%E8%91%AB%E8%8A%A6%E7%82%92%E9%B8%A1%E8%9B%8B.jpeg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "onion-eggs",
@@ -790,10 +790,10 @@ export const recipes = [
     "steps": ["洋葱切丝，青椒切丝，鸡蛋加少量盐打散。","锅放一半油，倒入蛋液炒至刚凝固并盛出。","放余油，洋葱和青椒大火炒90秒。","倒回鸡蛋，加盐和香醋，翻匀后立即出锅。"],
     "doneness": "鸡蛋完全凝固、无流动蛋液，蛋类菜中心达到71°C；配菜也须热透，不以炒散或表面凝固代替中心熟透。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "一点香醋能减弱洋葱刺激味，不放糖和生抽。",
-    "image": "assets/dishes/onion-eggs.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E6%B4%8B%E8%91%B1%E7%82%92%E9%B8%A1%E8%9B%8B/1.jpeg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "steamed-egg",
@@ -820,10 +820,10 @@ export const recipes = [
     "steps": ["四季豆去筋切段，沸水焯4分钟，捞出；此时不能当作已经安全熟透。","不粘锅放油、蒜末和肉末，炒散后加入榄菜。","放四季豆、水和生抽，加盖焖煮8–10分钟，中途防止烧干。","检查豆角彻底熟软、无硬芯和生豆味，肉末全熟；未熟继续加热。"],
     "doneness": "肉末中心达到75°C；四季豆必须彻底熟软、无硬芯，温度达到不能代替充分烹煮。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "榄菜4g已带油盐，生抽只用3ml，不补盐；不用过油干煸。",
-    "image": "assets/dishes/olive-bean-mince.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/vegetable_dish/%E6%A6%84%E8%8F%9C%E8%82%89%E6%9C%AB%E5%9B%9B%E5%AD%A3%E8%B1%86/%E6%A6%84%E8%8F%9C%E8%82%89%E6%9C%AB%E5%9B%9B%E5%AD%A3%E8%B1%86.JPG",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "yellow-catfish-tofu-soup",
@@ -835,10 +835,10 @@ export const recipes = [
     "steps": ["昂刺鱼处理干净并擦干，豆腐切大块，姜切片。","锅放油煎鱼两面至定型，加入姜片。","冲入800ml开水，大火滚6分钟，再放豆腐转小火煮10分钟。","加盐和白胡椒，撒葱花后关火。"],
     "doneness": "鱼肉最厚处中心达到63°C、完全不透明并可轻松分离；探头避开鱼骨，鱼眼变白、外皮颜色不能代替中心熟透判断。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "先煎后冲开水形成乳白汤，盐最后加；无需鸡精。",
-    "image": "assets/dishes/yellow-catfish-tofu-soup.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/soup/%E6%98%82%E5%88%BA%E9%B1%BC%E8%B1%86%E8%85%90%E6%B1%A4/%E6%98%82%E5%88%BA%E9%B1%BC%E8%B1%86%E8%85%90%E6%B1%A401.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "tangerine-peel-rib-soup",
@@ -850,10 +850,10 @@ export const recipes = [
     "steps": ["陈皮温水泡5分钟并刮去白瓤；排骨冷水下锅煮开3分钟，洗净。","排骨、陈皮、姜和900ml热水入锅，小火炖40分钟。","加白萝卜块再炖20分钟。","撇去浮油，加盐，关火焖5分钟。"],
     "doneness": "猪肉最厚处中心达到75°C，切开无半透明生肉；排骨测肉厚处避开骨头，炖至易离骨只作辅助判断。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "陈皮只用2g避免发苦，盐最后少量；汤面浮油撇净。",
-    "image": "assets/dishes/tangerine-peel-rib-soup.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/soup/%E9%99%88%E7%9A%AE%E6%8E%92%E9%AA%A8%E6%B1%A4/%E9%99%88%E7%9A%AE%E6%8E%92%E9%AA%A8%E6%B1%A4.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "lamb-soup",
@@ -865,10 +865,10 @@ export const recipes = [
     "steps": ["羊肉切薄片，冷水下锅煮开2分钟，洗去浮沫。","羊肉、姜片和900ml热水入锅，小火炖35分钟。","加入白萝卜块，再炖25分钟。","加盐、白胡椒，撒葱和香菜后关火。"],
     "doneness": "肉块最厚处中心达到75°C并继续炖至所需软度；安全熟透与炖软是两回事，筷子能插入不替代中心温度判断。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "白萝卜吸油去膻，白胡椒和香菜收尾；不额外放油。",
-    "image": "assets/dishes/lamb-soup.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/soup/%E7%BE%8A%E8%82%89%E6%B1%A4/%E7%BE%8A%E8%82%89%E6%B1%A4.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "corn-rib-soup",
@@ -880,10 +880,10 @@ export const recipes = [
     "steps": ["排骨修去可见肥肉，冷水焯3分钟后冲净，蔬菜洗净切块。","排骨、姜和水煮开，小火炖约40分钟，撇净浮油。","加入玉米、胡萝卜和白萝卜，再煮15–20分钟至软熟。","检查排骨熟透易嚼，加盐调匀，优先吃肉和蔬菜，不用喝完整锅汤。"],
     "doneness": "排骨最厚肉处中心达到75°C、肉易离骨，探头避骨，蔬菜熟软。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "玉米按可食部60g计入主食；不加油或浓汤宝，米饭保持小碗。",
-    "image": "assets/dishes/corn-rib-soup.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/soup/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4/%E7%8E%89%E7%B1%B3%E6%8E%92%E9%AA%A8%E6%B1%A4.jpeg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "tomato-shrimp-tofu-soup",
@@ -928,10 +928,10 @@ export const archivedRecipes = [
     "steps": ["虾去虾线、剪开背部并吸干；蒜切成细末。","平底锅化开黄油，中火炒蒜末30秒。","虾平铺入锅，每面煎约90秒。","加盐、黑胡椒，关火后加柠檬汁和葱花翻匀。"],
     "doneness": "虾肉最厚处中心达到63°C，完全不透明、肉质紧实；虾壳颜色和卷曲仅作辅助，红虾生时也可能已呈红色。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "蒜香和柠檬代替大量黄油，全程中火以免黄油焦苦。",
-    "image": "assets/dishes/butter-garlic-shrimp.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E8%92%9C%E9%A6%99%E9%BB%84%E6%B2%B9%E8%99%BE/1.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "crayfish",
@@ -943,10 +943,10 @@ export const archivedRecipes = [
     "steps": ["龙虾逐只刷洗腹部，剪去虾胃，保留虾黄较多的个体另行剔除死虾。","锅中少油炒姜蒜、辣椒、花椒和八角，加水、生抽与料酒煮开。","放龙虾中火卤12分钟，关火泡8分钟。","捞出沥汁，去掉不可食外壳后再吃。"],
     "doneness": "虾肉最厚处中心达到63°C，完全不透明、肉质紧实；虾壳颜色和卷曲仅作辅助，红虾生时也可能已呈红色。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "卤汁减盐少油，香料提供风味；蘸汁只取少量。",
-    "image": "assets/dishes/crayfish.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/aquatic/%E5%B0%8F%E9%BE%99%E8%99%BE/%E6%88%90%E5%93%81.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "black-bean-dace-greens",
@@ -958,10 +958,10 @@ export const archivedRecipes = [
     "steps": ["鲮鱼取出后沥油并撕小块，豆豉取少量；油麦菜洗净切两段。","锅烧热后放油，蒜末小火炒香。","先下油麦菜梗翻炒30秒，再放叶片和鲮鱼。","沿锅边加20ml水，大火翻匀，叶子刚软就出锅。"],
     "doneness": "鱼肉最厚处中心达到63°C、完全不透明并可轻松分离；探头避开鱼骨，鱼眼变白、外皮颜色不能代替中心熟透判断。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "罐头本身很咸，不再加盐；只取35g鱼肉并用清水快炒。",
-    "image": "assets/dishes/black-bean-dace-greens.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E8%B1%86%E8%B1%89%E9%B2%AE%E9%B1%BC%E6%B2%B9%E9%BA%A6%E8%8F%9C/%E8%B1%86%E8%B1%89%E9%B2%AE%E9%B1%BC%E6%B2%B9%E9%BA%A6%E8%8F%9C%E6%88%90%E5%93%81.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "potato-pork-ribs",
@@ -973,10 +973,10 @@ export const archivedRecipes = [
     "steps": ["排骨冷水下锅煮开3分钟，洗净浮沫。","排骨、姜、八角、料酒和700ml热水入锅，小火炖35分钟。","土豆切滚刀块，放入锅中续炖15分钟。","加生抽和盐，开盖收汁5分钟并撒葱花。"],
     "doneness": "猪肉最厚处中心达到75°C，切开无半透明生肉；排骨测肉厚处避开骨头，炖至易离骨只作辅助判断。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "选带肉少的小排并撇油，土豆已含淀粉，米饭控制小碗。",
-    "image": "assets/dishes/potato-pork-ribs.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E5%9C%9F%E8%B1%86%E7%82%96%E6%8E%92%E9%AA%A8/%E6%8E%92%E9%AA%A82.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "xiangqi-rice-duck",
@@ -988,10 +988,10 @@ export const archivedRecipes = [
     "steps": ["鸭腿去皮切3cm块，加姜葱、生抽、料酒和五香粉腌15分钟。","分次拌入大米粉和100ml水，让每块鸭肉均匀裹粉。","鸭皮面朝下码入耐热碗，水沸后中火蒸45分钟。","取出静置3分钟再翻扣装盘。"],
     "doneness": "鸡／鸭肉最厚处中心达到75°C，探头避开骨头；整块切开无半透明生肉，表面上色和骨边汁水仅作辅助判断。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "去皮减脂，米粉吸收鸭汁，生抽少量；不加额外油。",
-    "image": "assets/dishes/xiangqi-rice-duck.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/meat_dish/%E6%B9%98%E7%A5%81%E7%B1%B3%E5%A4%AB%E9%B8%AD/%E6%B9%98%E7%A5%81%E7%B1%B3%E5%A4%AB%E9%B8%AD.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   },
   {
     "id": "egg-drop-soup",
@@ -1003,10 +1003,10 @@ export const archivedRecipes = [
     "steps": ["鸡蛋在碗中充分打散至看不见成块蛋白，加入香油。","另锅把400ml水烧至持续大滚。","将沸水冲入蛋液搅匀，再全部倒回锅中，小火继续加热。","继续煮至蛋花完全凝固、汤重新煮沸，确认全熟后加盐食用。"],
     "doneness": "冲水后必须回锅加热至蛋花完全凝固、汤重新煮沸；中心达到71°C，不能仅凭沸水冲入或蛋花变白就判断安全。步骤时间仅作参考，须按大小、厚度调整，以完全熟透为准。",
     "seasoning": "用少量盐代替传统甜味，香油2ml收尾；不额外加糖。",
-    "image": "assets/dishes/egg-drop-soup.webp",
+    "image": "assets/dishes/dish-illustration-pending.svg",
     "portion": "1人份主菜",
-    "source": "https://github.com/Anduin2017/HowToCook/blob/master/dishes/soup/%E6%9C%B1%E9%9B%80%E6%B1%A4/%E6%9C%B1%E9%9B%80%E6%B1%A4.jpg",
-    "photoCredit": "HowToCook / Unlicense"
+    "source": "./IMAGE_CREDITS.md",
+    "photoCredit": "原创占位图"
   }
 ];
 export const replacementIds = {

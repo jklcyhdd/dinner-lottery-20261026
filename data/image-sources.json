@@ -1,17 +1,15 @@
 {
   "blanched-shrimp": {
     "name": "白灼虾",
-    "path": "dishes/aquatic/白灼虾/白灼虾.webp",
-    "crop": [
-      0.34,
-      0,
-      1,
-      1
-    ]
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "bream-tofu-stew": {
     "name": "鳊鱼炖豆腐",
-    "path": "dishes/aquatic/鳊鱼炖豆腐/鳊鱼炖豆腐.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "razor-clam-egg": {
     "name": "蛏肉蒸蛋",
@@ -31,21 +29,21 @@
   },
   "scallion-mandarin-fish": {
     "name": "葱油桂鱼",
-    "path": "dishes/aquatic/葱油桂鱼/葱油桂鱼.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "pan-red-shrimp": {
     "name": "干煎阿根廷红虾",
-    "path": "dishes/aquatic/干煎阿根廷红虾/干煎阿根廷红虾.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "butter-shrimp": {
     "name": "黄油煎虾",
-    "path": "dishes/aquatic/黄油煎虾/黄油煎虾.jpg",
-    "crop": [
-      0,
-      0.04,
-      0.73,
-      1
-    ]
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "mixed-grilled-fish": {
     "name": "一盘烤鱼",
@@ -55,29 +53,33 @@
   },
   "mustard-butter-prawns": {
     "name": "芥末黄油罗氏虾",
-    "path": "dishes/aquatic/芥末黄油罗氏虾/芥末黄油罗氏虾.jpg",
-    "crop": [
-      0.25,
-      0.01,
-      0.86,
-      0.98
-    ]
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "carp-cabbage-stew": {
     "name": "鲤鱼炖白菜",
-    "path": "dishes/aquatic/鲤鱼炖白菜/鲤鱼炖白菜.jpeg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "steamed-sea-bass": {
     "name": "清蒸鲈鱼",
-    "path": "dishes/aquatic/清蒸鲈鱼/清蒸鲈鱼.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "garlic-shrimp": {
     "name": "蒜蓉虾",
-    "path": "dishes/aquatic/蒜蓉虾/2.jpeg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "butter-garlic-shrimp": {
     "name": "蒜香黄油虾",
-    "path": "dishes/aquatic/蒜香黄油虾/1.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "sweet-sour-carp": {
     "name": "酸香鱼片",
@@ -87,23 +89,33 @@
   },
   "pan-crispy-fish": {
     "name": "香煎翘嘴鱼",
-    "path": "dishes/aquatic/香煎翘嘴鱼/香煎翘嘴鱼.jpeg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "crayfish": {
     "name": "小龙虾",
-    "path": "dishes/aquatic/小龙虾/成品.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "yangshuo-beer-fish": {
     "name": "少油番茄啤酒鱼",
-    "path": "dishes/aquatic/阳朔啤酒鱼/阳朔啤酒鱼.png"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "braised-prawns": {
     "name": "油焖大虾",
-    "path": "dishes/aquatic/油焖大虾/油焖大虾.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "pakistani-beef-curry": {
     "name": "番茄咖喱牛肉",
-    "path": "dishes/meat_dish/巴基斯坦牛肉咖喱/巴基斯坦牛肉咖喱.png"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "winter-melon-stuffed-pork": {
     "name": "冬瓜肉末蒸",
@@ -113,79 +125,99 @@
   },
   "black-bean-dace-greens": {
     "name": "豆豉鲮鱼油麦菜",
-    "path": "dishes/meat_dish/豆豉鲮鱼油麦菜/豆豉鲮鱼油麦菜成品.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "dry-fried-chicken": {
     "name": "少油青椒鸡丁",
-    "path": "dishes/meat_dish/干煸仔鸡/干煸仔鸡成品.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "kung-pao-chicken": {
     "name": "宫保鸡丁",
-    "path": "dishes/meat_dish/宫保鸡丁/宫保鸡丁.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "radish-beef-brisket": {
     "name": "广式萝卜牛腩",
-    "path": "dishes/meat_dish/广式萝卜牛腩/广式萝卜牛腩.webp"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "black-pepper-beef": {
     "name": "黑椒牛柳",
-    "path": "dishes/meat_dish/黑椒牛柳/黑椒牛柳.jpg",
-    "crop": [
-      0.12,
-      0.12,
-      0.97,
-      0.98
-    ]
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "ginger-chicken": {
     "name": "姜葱焖鸡",
-    "path": "dishes/meat_dish/姜炒鸡/姜炒鸡.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "braised-beef": {
     "name": "酱牛肉",
-    "path": "dishes/meat_dish/酱牛肉/酱牛肉.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "sauce-pork-ribs": {
     "name": "家常酱排骨",
-    "path": "dishes/meat_dish/酱排骨/2.jpeg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "jiao-bai-pork": {
     "name": "茭白炒肉",
-    "path": "dishes/meat_dish/茭白炒肉/2.jpeg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "air-fry-chicken": {
     "name": "空气炸锅鸡腿肉",
-    "path": "dishes/meat_dish/空气炸锅脆皮现腌炸鸡/外焦里嫩的脆皮空气炸锅炸鸡.jpeg",
-    "crop": [
-      0,
-      0.3,
-      1,
-      0.94
-    ]
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "mouthwatering-chicken": {
     "name": "温拌鸡腿",
-    "path": "dishes/meat_dish/口水鸡/口水鸡.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "chilled-shredded-chicken": {
     "name": "凉拌鸡丝",
-    "path": "dishes/meat_dish/凉拌鸡丝/凉拌鸡丝.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "five-spice-beef": {
     "name": "家常卤牛肉",
-    "path": "dishes/meat_dish/卤菜/卤牛肉.jpeg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "mapo-tofu": {
     "name": "少油麻婆豆腐",
-    "path": "dishes/meat_dish/麻婆豆腐/1.jpeg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "steak": {
     "name": "家常煎牛排",
-    "path": "dishes/meat_dish/牛排/牛排.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "beer-duck": {
     "name": "萝卜啤酒鸭",
-    "path": "dishes/meat_dish/啤酒鸭/啤酒鸭.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "stuffed-green-pepper": {
     "name": "青椒肉片蒸",
@@ -195,73 +227,99 @@
   },
   "pepper-potato-pork": {
     "name": "青椒土豆炒肉",
-    "path": "dishes/meat_dish/青椒土豆炒肉/青椒土豆炒肉.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "steamed-mandarin-fish": {
     "name": "清蒸鳜鱼",
-    "path": "dishes/meat_dish/清蒸鳜鱼/清蒸鳜鱼成品图.jpg",
-    "crop": [
-      0,
-      0.15,
-      1,
-      1
-    ]
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "lean-pork-potato": {
     "name": "瘦肉土豆片",
-    "path": "dishes/meat_dish/瘦肉土豆片/瘦肉土豆片.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "boiled-beef": {
     "name": "一锅水煮牛肉",
-    "path": "dishes/meat_dish/水煮牛肉/sznr12.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "potato-pork-ribs": {
     "name": "土豆炖排骨",
-    "path": "dishes/meat_dish/土豆炖排骨/排骨2.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "tomato-potato-beef": {
     "name": "西红柿土豆炖牛肉",
-    "path": "dishes/meat_dish/西红柿土豆炖牛肉/abaaba_1.png"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "xiangqi-rice-duck": {
     "name": "粉蒸鸭",
-    "path": "dishes/meat_dish/湘祁米夫鸭/湘祁米夫鸭.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "yellow-beef-stirfry": {
     "name": "小炒黄牛肉",
-    "path": "dishes/meat_dish/小炒黄牛肉/小炒黄牛肉.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "chicken-liver-stirfry": {
     "name": "青椒鸡肝",
-    "path": "dishes/meat_dish/小炒鸡肝/成品.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "xinjiang-chicken": {
     "name": "少油新疆大盘鸡",
-    "path": "dishes/meat_dish/新疆大盘鸡/大盘鸡.jpeg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "chu-hou-beef-brisket": {
     "name": "少酱柱候牛腩",
-    "path": "dishes/meat_dish/柱候牛腩/柱候牛腩.jpeg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "zibo-bbq": {
     "name": "淄博小烤肉",
-    "path": "dishes/meat_dish/淄博烧烤/淄博烧烤.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "spinach-eggs": {
     "name": "菠菜炒鸡蛋",
-    "path": "dishes/vegetable_dish/菠菜炒鸡蛋/菠菜炒鸡蛋.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "cabbage-eggs-noodles": {
     "name": "包菜鸡蛋粉丝",
-    "path": "dishes/vegetable_dish/包菜炒鸡蛋粉丝/1.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "zucchini-eggs": {
     "name": "西葫芦炒鸡蛋",
-    "path": "dishes/vegetable_dish/西葫芦炒鸡蛋/西葫芦炒鸡蛋.jpeg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "onion-eggs": {
     "name": "洋葱炒鸡蛋",
-    "path": "dishes/vegetable_dish/洋葱炒鸡蛋/1.jpeg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "steamed-egg": {
     "name": "虾仁蒸蛋",
@@ -271,33 +329,39 @@
   },
   "olive-bean-mince": {
     "name": "榄菜肉末四季豆",
-    "path": "dishes/vegetable_dish/榄菜肉末四季豆/榄菜肉末四季豆.JPG"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "yellow-catfish-tofu-soup": {
     "name": "昂刺鱼豆腐汤",
-    "path": "dishes/soup/昂刺鱼豆腐汤/昂刺鱼豆腐汤01.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "tangerine-peel-rib-soup": {
     "name": "陈皮排骨汤",
-    "path": "dishes/soup/陈皮排骨汤/陈皮排骨汤.jpg",
-    "crop": [
-      0,
-      0.5,
-      0.72,
-      1
-    ]
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "lamb-soup": {
     "name": "清炖羊肉汤",
-    "path": "dishes/soup/羊肉汤/羊肉汤.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "corn-rib-soup": {
     "name": "玉米排骨汤",
-    "path": "dishes/soup/玉米排骨汤/玉米排骨汤.jpeg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "egg-drop-soup": {
     "name": "朱雀冲蛋汤",
-    "path": "dishes/soup/朱雀汤/朱雀汤.jpg"
+    "path": "assets/dishes/dish-illustration-pending.svg",
+    "status": "photo-pending",
+    "note": "原创占位图，不是菜品照片"
   },
   "scallion-steamed-chicken": {
     "name": "葱油蒸鸡腿",
